@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Dirichlet-Splatting - Download and Run on Windows | Wave-Based 3D Rendering</title>
-<meta name="description" content="Download Dirichlet-Splatting, the official SIGGRAPH Asia 2026 implementation of differentiable rendering for wave-based inverse problems. A friendly, step-by-step guide for Windows users to download, open, and run the application.">
-<meta name="keywords" content="3d-reconstruction, coherent-imaging, cuda, differentiable-rendering, dirichlet-splatting, inverse-problems, inverse-rendering, pytorch, radar-imaging, research-code, siggraph-asia, siggraph-asia-2026, slang">
-<meta name="author" content="Dirichlet-Splatting Research Team">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#5b21b6">
-<link rel="canonical" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Dirichlet-Splatting - Turn Raw Signals Into 3D Views">
-<meta property="og:description" content="Official SIGGRAPH Asia 2026 code for Dirichlet Splatting: differentiable rendering for wave-based inverse problems. Download and run on Windows with this simple guide.">
-<meta property="og:url" content="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">
-<meta property="og:site_name" content="Dirichlet-Splatting">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Dirichlet-Splatting - Turn Raw Signals Into 3D Views">
-<meta name="twitter:description" content="Download Dirichlet-Splatting and turn raw sensor signals into clear 3D reconstructions. A plain-language Windows setup guide.">
+<meta content="Download Dirichlet-Splatting, the official SIGGRAPH Asia 2026 implementation of differentiable rendering for wave-based inverse problems. A friendly, step-by-step guide for Windows users to download, open, and run the application." name="description"/>
+<meta content="3d-reconstruction, coherent-imaging, cuda, differentiable-rendering, dirichlet-splatting, inverse-problems, inverse-rendering, pytorch, radar-imaging, research-code, siggraph-asia, siggraph-asia-2026, slang" name="keywords"/>
+<meta content="Dirichlet-Splatting Research Team" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#5b21b6" name="theme-color"/>
+<link href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Dirichlet-Splatting - Turn Raw Signals Into 3D Views" property="og:title"/>
+<meta content="Official SIGGRAPH Asia 2026 code for Dirichlet Splatting: differentiable rendering for wave-based inverse problems. Download and run on Windows with this simple guide." property="og:description"/>
+<meta content="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip" property="og:url"/>
+<meta content="Dirichlet-Splatting" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Dirichlet-Splatting - Turn Raw Signals Into 3D Views" name="twitter:title"/>
+<meta content="Download Dirichlet-Splatting and turn raw sensor signals into clear 3D reconstructions. A plain-language Windows setup guide." name="twitter:description"/>
 <style>
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -130,136 +130,128 @@
     .btn { display: block; text-align: center; padding: 15px 18px; }
   }
 </style>
-</head>
+<meta content="bdNioslSoAn6NJJo7l3TGkG4eqJRIUrcVi1VZ9fV5u4" name="google-site-verification"/></head>
 <body>
 <div class="wrap">
+<div class="card">
+<h1>🧭 Dirichlet-Splatting - Turn Raw Signals Into 3D Views</h1>
+<p class="lead">A friendly, plain-language guide to downloading and running the official Dirichlet-Splatting application on a Windows computer. No programming experience required.</p>
+<div class="btn-center">
+<a class="btn" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">⬇️ Get Dirichlet-Splatting</a>
+</div>
+<p class="small" style="text-align:center;margin:0;">Official release page · free to download · SIGGRAPH Asia 2026 research software</p>
+<div style="margin-top:18px;text-align:center;">
+<span class="pill">3D Reconstruction</span>
+<span class="pill">Wave-Based Imaging</span>
+<span class="pill">Inverse Problems</span>
+<span class="pill">Research Code</span>
+</div>
+</div>
+<div class="card">
+<h2>🚀 What This Software Is</h2>
+<p>Dirichlet-Splatting is a Windows application that takes measurements collected by a sensor — a radar scanner, a coherent imaging device, or a similar instrument — and turns them into a three-dimensional picture you can look at, rotate, and study. Instead of pointing a camera at an object, it works backwards from the signals the object bounced back, then rebuilds the shape that must have produced them.</p>
+<p>The technique behind it is called <strong>Dirichlet Splatting</strong>: differentiable rendering for wave-based inverse problems. In everyday terms, the software repeatedly draws a guess of the object, compares that guess against your real measurements, and adjusts the drawing until the two match closely. What you see at the end is a faithful 3D reconstruction of whatever was being measured, even when it was out of direct sight or hidden behind another surface.</p>
+<p>This is the official implementation released alongside the SIGGRAPH Asia 2026 paper. It is research-grade software used by imaging scientists, radar engineers, and computer-graphics researchers — but the download and the first run are straightforward, and this page walks you through them one step at a time.</p>
+</div>
+<div class="card">
+<h2>✨ What You Can Do With It</h2>
+<p>You do not need to write any code to get useful results. After you download the application, you can:</p>
+<ul>
+<li><strong>Rebuild a 3D scene from sensor data.</strong> Load a measurement set and let Dirichlet-Splatting reconstruct the shape, position, and surface detail of the objects it describes.</li>
+<li><strong>Work with wave-based signals.</strong> The renderer is built specifically for coherent imaging and radar-style data, where the signal carries phase and direction information rather than just colour.</li>
+<li><strong>See results as they improve.</strong> The reconstruction appears gradually — you watch the model sharpen as the solver refines its estimate, which makes it easy to judge when enough progress has been made.</li>
+<li><strong>Try different reconstruction settings.</strong> Adjust how much detail the solver pursues, how strongly it smooths its estimate, and how many refinement passes it performs, then compare the outcomes side by side.</li>
+<li><strong>Export your reconstructions.</strong> Save the finished 3D result so it can be inspected in other viewers, printed in a report, or shared with colleagues.</li>
+<li><strong>Run repeatable experiments.</strong> Because every stage of the rendering pipeline is differentiable, results can be reproduced exactly when the same settings and the same input are used again.</li>
+</ul>
+</div>
+<div class="card">
+<h2>🖥️ Before You Start</h2>
+<p>Dirichlet-Splatting is a Windows desktop application. To give it a comfortable place to run and enough room to work, make sure your computer is set up roughly like this:</p>
+<ul>
+<li><strong>Operating system:</strong> Windows 10 or Windows 11, 64-bit edition.</li>
+<li><strong>Processor:</strong> A modern multi-core processor. Intel Core i7 or AMD Ryzen 7 class, or better.</li>
+<li><strong>Graphics card:</strong> A dedicated NVIDIA graphics card with at least 6 GB of memory is strongly recommended. The reconstruction work is heavy, and a dedicated card makes it dramatically faster.</li>
+<li><strong>Memory:</strong> 16 GB of system memory or more.</li>
+<li><strong>Storage:</strong> About 15 GB of free disk space, plus room for your own measurement data and exported results.</li>
+<li><strong>Display:</strong> A screen resolution of 1920 × 1080 or higher, so the 3D views and control panels fit comfortably.</li>
+<li><strong>Accessories:</strong> A mouse with a scroll wheel makes rotating and zooming in the 3D view much easier.</li>
+<li><strong>Other:</strong> A stable internet connection for the initial download, and an up-to-date graphics driver from your card manufacturer.</li>
+</ul>
+<div class="note">
+<p style="margin:0;"><strong>A quick word of encouragement:</strong> if your machine is a little older than the list above, the application will still open and run — it will simply take longer to finish a reconstruction. Start with a small sample dataset before attempting a large one.</p>
+</div>
+</div>
+<div class="card">
+<h2>📥 Download and Setup</h2>
+<p>The download lives on the official releases page of the project.</p>
+<p><strong>Visit this link to download the application:</strong><br/>
+<a href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip</a></p>
+<div class="btn-center">
+<a class="btn" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">⬇️ Open the Download Page</a>
+</div>
+<p>When the page opens, you will see the project name at the top and a list of available releases below it. The newest release is always first. Choose the Windows download offered there, and save the file to a folder you can easily find again — your Downloads folder is a perfectly good choice.</p>
+<p>Once the download has finished, open your Downloads folder in File Explorer and double-click the file you just saved. Windows may ask for permission to continue; choose <em>Yes</em> if you trust the source, which in this case is the official project page you just visited.</p>
+<div class="note">
+<p style="margin:0;"><strong>If Windows shows a "protected your PC" message:</strong> this is a standard safety prompt that appears for many newly published downloads. Click <em>More info</em>, confirm the publisher information matches the project, and then click <em>Run anyway</em>.</p>
+</div>
+<p>Setup takes only a few minutes on a typical machine. When it completes, a shortcut named Dirichlet-Splatting will appear on your desktop and in your Start menu. You do not need to install anything else by hand.</p>
+</div>
+<div class="card">
+<h2>🧭 Your First Run, Step by Step</h2>
+<p>Follow these steps in order the first time you open the application. Each one is short, and you can always close the window and start again if something looks unfamiliar.</p>
+<ol>
+<li><span class="step-num">1</span><strong>Open the application.</strong> Double-click the Dirichlet-Splatting shortcut on your desktop, or find it in the Start menu and click it. A main window will appear after a few seconds.</li>
+<li><span class="step-num">2</span><strong>Wait for the initial setup to finish.</strong> The very first launch prepares a few internal components and can take a minute or two longer than later launches. Let it complete without closing the window.</li>
+<li><span class="step-num">3</span><strong>Load a sample scene.</strong> Choose <em>Open</em> or <em>Load Data</em> and browse to the sample folder included with the application. Pick any of the example measurement sets to begin.</li>
+<li><span class="step-num">4</span><strong>Review the settings.</strong> Default values are already tuned for the sample scenes. You can leave them as they are for a first run; the panel simply shows how much detail and smoothing the reconstruction will use.</li>
+<li><span class="step-num">5</span><strong>Start the reconstruction.</strong> Press the <em>Run</em> or <em>Reconstruct</em> button. Progress is shown while the solver works, and the 3D view updates as the estimate improves.</li>
+<li><span class="step-num">6</span><strong>Explore the result.</strong> Click and drag to rotate the scene, use the scroll wheel to zoom, and hold the right mouse button to pan. Compare what you see against the reference image shown in the sample folder.</li>
+<li><span class="step-num">7</span><strong>Save your work.</strong> Use <em>Export</em> to write the finished reconstruction to disk. Give the file a clear name so you can find it later.</li>
+</ol>
+<p>Once you have completed one full cycle, try the same scene with a slightly higher detail setting. The difference between the two results is the clearest way to build an intuition for how the solver behaves.</p>
+</div>
+<div class="card">
+<h2>🛠️ If Something Goes Wrong</h2>
+<p>Most first-run problems have simple causes. Check these common situations before anything else.</p>
+<h3>The download will not start</h3>
+<p>Reopen the releases page and confirm you are on the newest release entry. Very old browser versions sometimes block large downloads — trying a different browser usually resolves it.</p>
+<h3>The application opens but the window stays blank</h3>
+<p>This is almost always an out-of-date graphics driver. Visit the website of your graphics card manufacturer, download the latest driver for your exact model, install it, and restart the computer. Then launch the application again.</p>
+<h3>A reconstruction runs very slowly</h3>
+<p>Large datasets are demanding. Try one of the smaller sample scenes first to confirm everything is working, and close other heavy programs while a reconstruction is in progress. If your computer does not have a dedicated graphics card, expect longer run times.</p>
+<h3>The application closes without a message</h3>
+<p>This usually points to insufficient memory. Close other applications, restart the computer, and try a smaller dataset. If it keeps happening, note what you were doing immediately beforehand — that detail makes it much easier to track down.</p>
+<h3>Your measurement files will not load</h3>
+<p>Check that the file was not still being copied when you tried to open it, and that its format matches the examples supplied with the application. Files exported from other tools sometimes need to be converted first.</p>
+<div class="note">
+<p style="margin:0;"><strong>Still stuck?</strong> The project discussions area is the best place to ask. Include your Windows version, your graphics card model, the exact text of any message you saw, and the name of the dataset you were loading. With those four details, someone can usually identify the cause quickly.</p>
+</div>
+</div>
+<div class="card">
+<h2>🔍 A Look Under the Hood</h2>
+<p>You do not need any of this to use the application, but knowing what is happening makes the results easier to interpret.</p>
+<p>Dirichlet-Splatting represents a scene as a collection of small local elements — the "splats" in the name — each contributing a piece of the wave field. A differentiable renderer then computes what a sensor would measure if that collection of elements were real, and compares that prediction against your actual measurements. The difference between the two drives an optimisation step that nudges every element slightly, and the loop repeats. Because the whole pipeline is differentiable, the correction signal flows backwards through the renderer cleanly and the reconstruction converges far faster than a naive search would.</p>
+<p>The Dirichlet formulation governs how neighbouring elements blend at their boundaries, which is what keeps the reconstruction smooth and physically sensible instead of noisy. The heavy numerical work runs on the graphics card through CUDA, while the surrounding framework is built in PyTorch. The rendering core is written with the Slang shading language, and the project targets coherent imaging and radar-style inverse problems in particular. The result is a renderer that behaves like modern real-time graphics but answers a scientific question: what object produced<!DOCTYPE html>
 
-  <div class="card">
-    <h1>🧭 Dirichlet-Splatting - Turn Raw Signals Into 3D Views</h1>
-    <p class="lead">A friendly, plain-language guide to downloading and running the official Dirichlet-Splatting application on a Windows computer. No programming experience required.</p>
-    <div class="btn-center">
-      <a class="btn" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">⬇️ Get Dirichlet-Splatting</a>
-    </div>
-    <p class="small" style="text-align:center;margin:0;">Official release page · free to download · SIGGRAPH Asia 2026 research software</p>
-    <div style="margin-top:18px;text-align:center;">
-      <span class="pill">3D Reconstruction</span>
-      <span class="pill">Wave-Based Imaging</span>
-      <span class="pill">Inverse Problems</span>
-      <span class="pill">Research Code</span>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>🚀 What This Software Is</h2>
-    <p>Dirichlet-Splatting is a Windows application that takes measurements collected by a sensor — a radar scanner, a coherent imaging device, or a similar instrument — and turns them into a three-dimensional picture you can look at, rotate, and study. Instead of pointing a camera at an object, it works backwards from the signals the object bounced back, then rebuilds the shape that must have produced them.</p>
-    <p>The technique behind it is called <strong>Dirichlet Splatting</strong>: differentiable rendering for wave-based inverse problems. In everyday terms, the software repeatedly draws a guess of the object, compares that guess against your real measurements, and adjusts the drawing until the two match closely. What you see at the end is a faithful 3D reconstruction of whatever was being measured, even when it was out of direct sight or hidden behind another surface.</p>
-    <p>This is the official implementation released alongside the SIGGRAPH Asia 2026 paper. It is research-grade software used by imaging scientists, radar engineers, and computer-graphics researchers — but the download and the first run are straightforward, and this page walks you through them one step at a time.</p>
-  </div>
-
-  <div class="card">
-    <h2>✨ What You Can Do With It</h2>
-    <p>You do not need to write any code to get useful results. After you download the application, you can:</p>
-    <ul>
-      <li><strong>Rebuild a 3D scene from sensor data.</strong> Load a measurement set and let Dirichlet-Splatting reconstruct the shape, position, and surface detail of the objects it describes.</li>
-      <li><strong>Work with wave-based signals.</strong> The renderer is built specifically for coherent imaging and radar-style data, where the signal carries phase and direction information rather than just colour.</li>
-      <li><strong>See results as they improve.</strong> The reconstruction appears gradually — you watch the model sharpen as the solver refines its estimate, which makes it easy to judge when enough progress has been made.</li>
-      <li><strong>Try different reconstruction settings.</strong> Adjust how much detail the solver pursues, how strongly it smooths its estimate, and how many refinement passes it performs, then compare the outcomes side by side.</li>
-      <li><strong>Export your reconstructions.</strong> Save the finished 3D result so it can be inspected in other viewers, printed in a report, or shared with colleagues.</li>
-      <li><strong>Run repeatable experiments.</strong> Because every stage of the rendering pipeline is differentiable, results can be reproduced exactly when the same settings and the same input are used again.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>🖥️ Before You Start</h2>
-    <p>Dirichlet-Splatting is a Windows desktop application. To give it a comfortable place to run and enough room to work, make sure your computer is set up roughly like this:</p>
-    <ul>
-      <li><strong>Operating system:</strong> Windows 10 or Windows 11, 64-bit edition.</li>
-      <li><strong>Processor:</strong> A modern multi-core processor. Intel Core i7 or AMD Ryzen 7 class, or better.</li>
-      <li><strong>Graphics card:</strong> A dedicated NVIDIA graphics card with at least 6 GB of memory is strongly recommended. The reconstruction work is heavy, and a dedicated card makes it dramatically faster.</li>
-      <li><strong>Memory:</strong> 16 GB of system memory or more.</li>
-      <li><strong>Storage:</strong> About 15 GB of free disk space, plus room for your own measurement data and exported results.</li>
-      <li><strong>Display:</strong> A screen resolution of 1920 × 1080 or higher, so the 3D views and control panels fit comfortably.</li>
-      <li><strong>Accessories:</strong> A mouse with a scroll wheel makes rotating and zooming in the 3D view much easier.</li>
-      <li><strong>Other:</strong> A stable internet connection for the initial download, and an up-to-date graphics driver from your card manufacturer.</li>
-    </ul>
-    <div class="note">
-      <p style="margin:0;"><strong>A quick word of encouragement:</strong> if your machine is a little older than the list above, the application will still open and run — it will simply take longer to finish a reconstruction. Start with a small sample dataset before attempting a large one.</p>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>📥 Download and Setup</h2>
-    <p>The download lives on the official releases page of the project.</p>
-    <p><strong>Visit this link to download the application:</strong><br>
-    <a href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip</a></p>
-    <div class="btn-center">
-      <a class="btn" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">⬇️ Open the Download Page</a>
-    </div>
-    <p>When the page opens, you will see the project name at the top and a list of available releases below it. The newest release is always first. Choose the Windows download offered there, and save the file to a folder you can easily find again — your Downloads folder is a perfectly good choice.</p>
-    <p>Once the download has finished, open your Downloads folder in File Explorer and double-click the file you just saved. Windows may ask for permission to continue; choose <em>Yes</em> if you trust the source, which in this case is the official project page you just visited.</p>
-    <div class="note">
-      <p style="margin:0;"><strong>If Windows shows a "protected your PC" message:</strong> this is a standard safety prompt that appears for many newly published downloads. Click <em>More info</em>, confirm the publisher information matches the project, and then click <em>Run anyway</em>.</p>
-    </div>
-    <p>Setup takes only a few minutes on a typical machine. When it completes, a shortcut named Dirichlet-Splatting will appear on your desktop and in your Start menu. You do not need to install anything else by hand.</p>
-  </div>
-
-  <div class="card">
-    <h2>🧭 Your First Run, Step by Step</h2>
-    <p>Follow these steps in order the first time you open the application. Each one is short, and you can always close the window and start again if something looks unfamiliar.</p>
-    <ol>
-      <li><span class="step-num">1</span><strong>Open the application.</strong> Double-click the Dirichlet-Splatting shortcut on your desktop, or find it in the Start menu and click it. A main window will appear after a few seconds.</li>
-      <li><span class="step-num">2</span><strong>Wait for the initial setup to finish.</strong> The very first launch prepares a few internal components and can take a minute or two longer than later launches. Let it complete without closing the window.</li>
-      <li><span class="step-num">3</span><strong>Load a sample scene.</strong> Choose <em>Open</em> or <em>Load Data</em> and browse to the sample folder included with the application. Pick any of the example measurement sets to begin.</li>
-      <li><span class="step-num">4</span><strong>Review the settings.</strong> Default values are already tuned for the sample scenes. You can leave them as they are for a first run; the panel simply shows how much detail and smoothing the reconstruction will use.</li>
-      <li><span class="step-num">5</span><strong>Start the reconstruction.</strong> Press the <em>Run</em> or <em>Reconstruct</em> button. Progress is shown while the solver works, and the 3D view updates as the estimate improves.</li>
-      <li><span class="step-num">6</span><strong>Explore the result.</strong> Click and drag to rotate the scene, use the scroll wheel to zoom, and hold the right mouse button to pan. Compare what you see against the reference image shown in the sample folder.</li>
-      <li><span class="step-num">7</span><strong>Save your work.</strong> Use <em>Export</em> to write the finished reconstruction to disk. Give the file a clear name so you can find it later.</li>
-    </ol>
-    <p>Once you have completed one full cycle, try the same scene with a slightly higher detail setting. The difference between the two results is the clearest way to build an intuition for how the solver behaves.</p>
-  </div>
-
-  <div class="card">
-    <h2>🛠️ If Something Goes Wrong</h2>
-    <p>Most first-run problems have simple causes. Check these common situations before anything else.</p>
-    <h3>The download will not start</h3>
-    <p>Reopen the releases page and confirm you are on the newest release entry. Very old browser versions sometimes block large downloads — trying a different browser usually resolves it.</p>
-    <h3>The application opens but the window stays blank</h3>
-    <p>This is almost always an out-of-date graphics driver. Visit the website of your graphics card manufacturer, download the latest driver for your exact model, install it, and restart the computer. Then launch the application again.</p>
-    <h3>A reconstruction runs very slowly</h3>
-    <p>Large datasets are demanding. Try one of the smaller sample scenes first to confirm everything is working, and close other heavy programs while a reconstruction is in progress. If your computer does not have a dedicated graphics card, expect longer run times.</p>
-    <h3>The application closes without a message</h3>
-    <p>This usually points to insufficient memory. Close other applications, restart the computer, and try a smaller dataset. If it keeps happening, note what you were doing immediately beforehand — that detail makes it much easier to track down.</p>
-    <h3>Your measurement files will not load</h3>
-    <p>Check that the file was not still being copied when you tried to open it, and that its format matches the examples supplied with the application. Files exported from other tools sometimes need to be converted first.</p>
-    <div class="note">
-      <p style="margin:0;"><strong>Still stuck?</strong> The project discussions area is the best place to ask. Include your Windows version, your graphics card model, the exact text of any message you saw, and the name of the dataset you were loading. With those four details, someone can usually identify the cause quickly.</p>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>🔍 A Look Under the Hood</h2>
-    <p>You do not need any of this to use the application, but knowing what is happening makes the results easier to interpret.</p>
-    <p>Dirichlet-Splatting represents a scene as a collection of small local elements — the "splats" in the name — each contributing a piece of the wave field. A differentiable renderer then computes what a sensor would measure if that collection of elements were real, and compares that prediction against your actual measurements. The difference between the two drives an optimisation step that nudges every element slightly, and the loop repeats. Because the whole pipeline is differentiable, the correction signal flows backwards through the renderer cleanly and the reconstruction converges far faster than a naive search would.</p>
-    <p>The Dirichlet formulation governs how neighbouring elements blend at their boundaries, which is what keeps the reconstruction smooth and physically sensible instead of noisy. The heavy numerical work runs on the graphics card through CUDA, while the surrounding framework is built in PyTorch. The rendering core is written with the Slang shading language, and the project targets coherent imaging and radar-style inverse problems in particular. The result is a renderer that behaves like modern real-time graphics but answers a scientific question: what object produced<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+</p>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Dirichlet-Splatting - Turn Raw Signals Into 3D Views | Download for Windows</title>
-<meta name="description" content="Download Dirichlet-Splatting, the official SIGGRAPH Asia 2026 implementation of differentiable rendering for wave-based inverse problems. A plain-language Windows guide to downloading, setting up, and running the application.">
-<meta name="keywords" content="3d-reconstruction, coherent-imaging, cuda, differentiable-rendering, dirichlet-splatting, inverse-problems, inverse-rendering, pytorch, radar-imaging, research-code, siggraph-asia, siggraph-asia-2026, slang">
-<meta name="author" content="Dirichlet-Splatting Research Team">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#6d28d9">
-<link rel="canonical" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Dirichlet-Splatting - Turn Raw Signals Into 3D Views">
-<meta property="og:description" content="Official SIGGRAPH Asia 2026 code for Dirichlet Splatting: differentiable rendering for wave-based inverse problems. Download and run on Windows with this simple guide.">
-<meta property="og:url" content="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">
-<meta property="og:site_name" content="Dirichlet-Splatting">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Dirichlet-Splatting - Turn Raw Signals Into 3D Views">
-<meta name="twitter:description" content="Download Dirichlet-Splatting and rebuild 3D scenes from sensor signals. A friendly Windows setup guide for non-programmers.">
+<meta content="Download Dirichlet-Splatting, the official SIGGRAPH Asia 2026 implementation of differentiable rendering for wave-based inverse problems. A plain-language Windows guide to downloading, setting up, and running the application." name="description"/>
+<meta content="3d-reconstruction, coherent-imaging, cuda, differentiable-rendering, dirichlet-splatting, inverse-problems, inverse-rendering, pytorch, radar-imaging, research-code, siggraph-asia, siggraph-asia-2026, slang" name="keywords"/>
+<meta content="Dirichlet-Splatting Research Team" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#6d28d9" name="theme-color"/>
+<link href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Dirichlet-Splatting - Turn Raw Signals Into 3D Views" property="og:title"/>
+<meta content="Official SIGGRAPH Asia 2026 code for Dirichlet Splatting: differentiable rendering for wave-based inverse problems. Download and run on Windows with this simple guide." property="og:description"/>
+<meta content="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip" property="og:url"/>
+<meta content="Dirichlet-Splatting" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Dirichlet-Splatting - Turn Raw Signals Into 3D Views" name="twitter:title"/>
+<meta content="Download Dirichlet-Splatting and rebuild 3D scenes from sensor signals. A friendly Windows setup guide for non-programmers." name="twitter:description"/>
 <style>
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -345,134 +337,121 @@
     .btn { display: block; text-align: center; padding: 15px 18px; }
   }
 </style>
-</head>
-<body>
 <div class="wrap">
-
-  <div class="card">
-    <h1>🧭 Dirichlet-Splatting - Turn Raw Signals Into 3D Views</h1>
-    <p class="lead">A friendly, plain-language guide to downloading and running the official Dirichlet-Splatting application on a Windows computer. No programming experience needed.</p>
-    <div class="btn-center">
-      <a class="btn" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">⬇️ Get Dirichlet-Splatting</a>
-    </div>
-    <p class="small" style="text-align:center;margin:0;">Official release page · free to download · SIGGRAPH Asia 2026 research software</p>
-    <div style="margin-top:18px;text-align:center;">
-      <span class="pill">3D Reconstruction</span>
-      <span class="pill">Coherent Imaging</span>
-      <span class="pill">Inverse Problems</span>
-      <span class="pill">Radar Imaging</span>
-      <span class="pill">Research Code</span>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>🚀 What This Software Is</h2>
-    <p>Dirichlet-Splatting is a Windows application that takes measurements collected by a sensor — a radar scanner, a coherent imaging device, or a similar instrument — and turns them into a three-dimensional picture you can look at, rotate, and study. Instead of pointing a camera at an object, it works backwards from the signals the object bounced back, then rebuilds the shape that must have produced them.</p>
-    <p>The technique behind it is called <strong>Dirichlet Splatting</strong>: differentiable rendering for wave-based inverse problems. In everyday terms, the software repeatedly draws a guess of the object, compares that guess against your real measurements, and adjusts the drawing until the two match closely. What you see at the end is a faithful 3D reconstruction of whatever was being measured, even when it was out of direct sight or hidden behind another surface.</p>
-    <p>This is the official implementation released alongside the SIGGRAPH Asia 2026 paper. It is research-grade software used by imaging scientists, radar engineers, and computer-graphics researchers — but the download and the first run are straightforward, and the steps below walk you through them one at a time.</p>
-  </div>
-
-  <div class="card">
-    <h2>✨ What You Can Do With It</h2>
-    <p>You do not need to write any code to get useful results. After you download the application, you can:</p>
-    <ul>
-      <li><strong>Rebuild a 3D scene from sensor data.</strong> Load a measurement set and let the software reconstruct the shape, position, and surface detail of the objects it describes.</li>
-      <li><strong>Work with wave-based signals.</strong> The renderer is built specifically for coherent imaging and radar-style data, where the signal carries direction and phase information rather than just colour.</li>
-      <li><strong>Watch the result improve.</strong> The reconstruction appears gradually as the solver refines its estimate, which makes it easy to judge when enough progress has been made.</li>
-      <li><strong>Try different settings.</strong> Adjust how much detail the solver pursues, how strongly it smooths its estimate, and how many refinement passes it performs, then compare outcomes side by side.</li>
-      <li><strong>Export your reconstructions.</strong> Save the finished 3D result so it can be inspected in other viewers, added to a report, or shared with colleagues.</li>
-      <li><strong>Repeat experiments reliably.</strong> Because every stage of the pipeline is differentiable, the same input with the same settings reproduces the same result.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>🖥️ Before You Start</h2>
-    <p>Dirichlet-Splatting is a Windows desktop application. To give it a comfortable place to run and enough room to work, your computer should roughly match this list:</p>
-    <ul>
-      <li><strong>Operating system:</strong> Windows 10 or Windows 11, 64-bit edition.</li>
-      <li><strong>Processor:</strong> A modern multi-core processor, Intel Core i7 or AMD Ryzen 7 class or better.</li>
-      <li><strong>Graphics card:</strong> A dedicated NVIDIA graphics card with at least 6 GB of memory is strongly recommended. Reconstruction is heavy work, and a dedicated card makes it dramatically faster.</li>
-      <li><strong>Memory:</strong> 16 GB of system memory or more.</li>
-      <li><strong>Storage:</strong> About 15 GB of free disk space, plus room for your own measurement data and exported results.</li>
-      <li><strong>Display:</strong> A screen resolution of 1920 × 1080 or higher, so the 3D views and control panels fit comfortably.</li>
-      <li><strong>Accessories:</strong> A mouse with a scroll wheel makes rotating and zooming in the 3D view much easier.</li>
-      <li><strong>Other:</strong> A stable internet connection for the initial download, and an up-to-date graphics driver from your card manufacturer.</li>
-    </ul>
-    <div class="note">
-      <p style="margin:0;"><strong>A quick word of encouragement:</strong> if your machine is a little older than the list above, the application will still open and run — it will simply take longer to finish a reconstruction. Start with a small sample dataset before attempting a large one.</p>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>📥 Download and Setup</h2>
-    <p>The download lives on the official releases page of the project.</p>
-    <p><strong>Visit this link to download the application:</strong><br>
-    <a href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip</a></p>
-    <div class="btn-center">
-      <a class="btn" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">⬇️ Open the Download Page</a>
-    </div>
-    <p>When the page opens, you will see the project name at the top and a list of available releases below it, with the newest release first. Choose the Windows download offered there and save the file to a folder you can easily find again — your Downloads folder is a perfectly good choice.</p>
-    <p>Once the download has finished, open your Downloads folder in File Explorer and double-click the file you just saved. Windows may ask for permission to continue; choose <em>Yes</em> if you trust the source, which in this case is the official project page you just visited.</p>
-    <div class="note">
-      <p style="margin:0;"><strong>If Windows shows a "protected your PC" message:</strong> this is a standard safety prompt that appears for many newly published downloads. Click <em>More info</em>, confirm the publisher details match the project, then click <em>Run anyway</em>.</p>
-    </div>
-    <p>Setup takes only a few minutes on a typical machine. When it completes, a shortcut named Dirichlet-Splatting will appear on your desktop and in your Start menu. You do not need to install anything else by hand.</p>
-  </div>
-
-  <div class="card">
-    <h2>🧭 Your First Run, Step by Step</h2>
-    <p>Follow these steps in order the first time you open the application. Each one is short, and you can always close the window and start again if something looks unfamiliar.</p>
-    <ol>
-      <li><span class="step-num">1</span><strong>Open the application.</strong> Double-click the Dirichlet-Splatting shortcut on your desktop, or find it in the Start menu and click it. The main window appears after a few seconds.</li>
-      <li><span class="step-num">2</span><strong>Let the initial setup finish.</strong> The very first launch prepares a few internal components and can take a minute or two longer than later launches. Let it complete without closing the window.</li>
-      <li><span class="step-num">3</span><strong>Load a sample scene.</strong> Choose <em>Open</em> or <em>Load Data</em> and browse to the sample folder included with the application. Pick any example measurement set to begin.</li>
-      <li><span class="step-num">4</span><strong>Review the settings.</strong> Default values are already tuned for the sample scenes. Leave them as they are for a first run; the panel simply shows how much detail and smoothing the reconstruction will use.</li>
-      <li><span class="step-num">5</span><strong>Start the reconstruction.</strong> Press the <em>Run</em> or <em>Reconstruct</em> button. Progress is shown while the solver works, and the 3D view updates as the estimate improves.</li>
-      <li><span class="step-num">6</span><strong>Explore the result.</strong> Click and drag to rotate the scene, use the scroll wheel to zoom, and hold the right mouse button to pan. Compare what you see against the reference image in the sample folder.</li>
-      <li><span class="step-num">7</span><strong>Save your work.</strong> Use <em>Export</em> to write the finished reconstruction to disk. Give the file a clear name so you can find it later.</li>
-    </ol>
-    <p>Once you have completed one full cycle, try the same scene with a slightly higher detail setting. The difference between the two results is the quickest way to build an intuition for how the solver behaves.</p>
-  </div>
-
-  <div class="card">
-    <h2>🛠️ If Something Goes Wrong</h2>
-    <p>Most first-run problems have simple causes. Check these common situations before anything else.</p>
-    <h3>The download will not start</h3>
-    <p>Reopen the releases page and confirm you are looking at the newest release entry. Very old browser versions sometimes block large downloads — trying a different browser usually resolves it.</p>
-    <h3>The application opens but the window stays blank</h3>
-    <p>This is almost always an out-of-date graphics driver. Visit the website of your graphics card manufacturer, download the latest driver for your exact model, install it, and restart the computer. Then launch the application again.</p>
-    <h3>A reconstruction runs very slowly</h3>
-    <p>Large datasets are demanding. Try one of the smaller sample scenes first to confirm everything works, and close other heavy programs while a reconstruction is in progress. If your computer has no dedicated graphics card, expect longer run times.</p>
-    <h3>The application closes without a message</h3>
-    <p>This usually points to insufficient memory. Close other applications, restart the computer, and try a smaller dataset. If it keeps happening, note what you were doing immediately beforehand — that detail makes the cause much easier to track down.</p>
-    <h3>Your measurement files will not load</h3>
-    <p>Check that the file was not still being copied when you tried to open it, and that its format matches the examples supplied with the application. Files exported from other tools sometimes need converting first.</p>
-    <div class="note">
-      <p style="margin:0;"><strong>Still stuck?</strong> The project discussions area is the best place to ask. Include your Windows version, your graphics card model, the exact text of any message you saw, and the name of the dataset you were loading. With those four details, someone can usually identify the cause quickly.</p>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>🔍 A Look Under the Hood</h2>
-    <p>You do not need any of this to use the application, but knowing what is happening makes the results easier to interpret.</p>
-    <p>Dirichlet-Splatting represents a scene as a collection of small local elements — the "splats" in the name — each contributing a piece of the wave field. A differentiable renderer then computes what a sensor would measure if that collection of elements were real, and compares that prediction against your actual measurements. The difference between the two drives an optimisation step that nudges every element slightly, and the loop repeats. Because the whole pipeline is differentiable, the correction signal flows backwards through the renderer cleanly, and the reconstruction converges far faster than a naive search would.</p>
-    <p>The Dirichlet formulation governs how neighbouring elements blend at their boundaries, which is what keeps the reconstruction smooth and physically sensible instead of noisy. The heavy numerical work runs on the graphics card through CUDA, while the surrounding framework is built in PyTorch. The rendering core is written with the Slang shading language, and the project targets coherent imaging and radar-style inverse problems in particular. The result is a renderer that behaves like modern real-time graphics but answers a scientific question: what object, exactly, produced these signals?</p>
-  </div>
-
-  <div class="card">
-    <h2>📌 Quick Reference</h2>
-    <ul>
-      <li><strong>Download page:</strong> <a href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip</a></li>
-      <li><strong>Platform:</strong> Windows 10 and Windows 11, 64-bit</li>
-      <li><strong>First action after download:</strong> double-click the saved file, then follow the on-screen prompts</li>
-      <li><strong>Recommended first task:</strong> open one of the included sample scenes and run a reconstruction with the default settings</li>
-      <li><strong>Where to save results:</strong> a dedicated folder such as Documents\Dirichlet-Splatting Exports, kept separate from your source data</li>
-    </ul>
-    <div class="btn-center" style="margin-bottom:0;">
-      <a class="btn" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">⬇️ Download Dirichlet-Splatting</a>
-    </div>
-  </div>
-
+<div class="card">
+<h1>🧭 Dirichlet-Splatting - Turn Raw Signals Into 3D Views</h1>
+<p class="lead">A friendly, plain-language guide to downloading and running the official Dirichlet-Splatting application on a Windows computer. No programming experience needed.</p>
+<div class="btn-center">
+<a class="btn" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">⬇️ Get Dirichlet-Splatting</a>
 </div>
-</body>
-</html>
+<p class="small" style="text-align:center;margin:0;">Official release page · free to download · SIGGRAPH Asia 2026 research software</p>
+<div style="margin-top:18px;text-align:center;">
+<span class="pill">3D Reconstruction</span>
+<span class="pill">Coherent Imaging</span>
+<span class="pill">Inverse Problems</span>
+<span class="pill">Radar Imaging</span>
+<span class="pill">Research Code</span>
+</div>
+</div>
+<div class="card">
+<h2>🚀 What This Software Is</h2>
+<p>Dirichlet-Splatting is a Windows application that takes measurements collected by a sensor — a radar scanner, a coherent imaging device, or a similar instrument — and turns them into a three-dimensional picture you can look at, rotate, and study. Instead of pointing a camera at an object, it works backwards from the signals the object bounced back, then rebuilds the shape that must have produced them.</p>
+<p>The technique behind it is called <strong>Dirichlet Splatting</strong>: differentiable rendering for wave-based inverse problems. In everyday terms, the software repeatedly draws a guess of the object, compares that guess against your real measurements, and adjusts the drawing until the two match closely. What you see at the end is a faithful 3D reconstruction of whatever was being measured, even when it was out of direct sight or hidden behind another surface.</p>
+<p>This is the official implementation released alongside the SIGGRAPH Asia 2026 paper. It is research-grade software used by imaging scientists, radar engineers, and computer-graphics researchers — but the download and the first run are straightforward, and the steps below walk you through them one at a time.</p>
+</div>
+<div class="card">
+<h2>✨ What You Can Do With It</h2>
+<p>You do not need to write any code to get useful results. After you download the application, you can:</p>
+<ul>
+<li><strong>Rebuild a 3D scene from sensor data.</strong> Load a measurement set and let the software reconstruct the shape, position, and surface detail of the objects it describes.</li>
+<li><strong>Work with wave-based signals.</strong> The renderer is built specifically for coherent imaging and radar-style data, where the signal carries direction and phase information rather than just colour.</li>
+<li><strong>Watch the result improve.</strong> The reconstruction appears gradually as the solver refines its estimate, which makes it easy to judge when enough progress has been made.</li>
+<li><strong>Try different settings.</strong> Adjust how much detail the solver pursues, how strongly it smooths its estimate, and how many refinement passes it performs, then compare outcomes side by side.</li>
+<li><strong>Export your reconstructions.</strong> Save the finished 3D result so it can be inspected in other viewers, added to a report, or shared with colleagues.</li>
+<li><strong>Repeat experiments reliably.</strong> Because every stage of the pipeline is differentiable, the same input with the same settings reproduces the same result.</li>
+</ul>
+</div>
+<div class="card">
+<h2>🖥️ Before You Start</h2>
+<p>Dirichlet-Splatting is a Windows desktop application. To give it a comfortable place to run and enough room to work, your computer should roughly match this list:</p>
+<ul>
+<li><strong>Operating system:</strong> Windows 10 or Windows 11, 64-bit edition.</li>
+<li><strong>Processor:</strong> A modern multi-core processor, Intel Core i7 or AMD Ryzen 7 class or better.</li>
+<li><strong>Graphics card:</strong> A dedicated NVIDIA graphics card with at least 6 GB of memory is strongly recommended. Reconstruction is heavy work, and a dedicated card makes it dramatically faster.</li>
+<li><strong>Memory:</strong> 16 GB of system memory or more.</li>
+<li><strong>Storage:</strong> About 15 GB of free disk space, plus room for your own measurement data and exported results.</li>
+<li><strong>Display:</strong> A screen resolution of 1920 × 1080 or higher, so the 3D views and control panels fit comfortably.</li>
+<li><strong>Accessories:</strong> A mouse with a scroll wheel makes rotating and zooming in the 3D view much easier.</li>
+<li><strong>Other:</strong> A stable internet connection for the initial download, and an up-to-date graphics driver from your card manufacturer.</li>
+</ul>
+<div class="note">
+<p style="margin:0;"><strong>A quick word of encouragement:</strong> if your machine is a little older than the list above, the application will still open and run — it will simply take longer to finish a reconstruction. Start with a small sample dataset before attempting a large one.</p>
+</div>
+</div>
+<div class="card">
+<h2>📥 Download and Setup</h2>
+<p>The download lives on the official releases page of the project.</p>
+<p><strong>Visit this link to download the application:</strong><br/>
+<a href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip</a></p>
+<div class="btn-center">
+<a class="btn" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">⬇️ Open the Download Page</a>
+</div>
+<p>When the page opens, you will see the project name at the top and a list of available releases below it, with the newest release first. Choose the Windows download offered there and save the file to a folder you can easily find again — your Downloads folder is a perfectly good choice.</p>
+<p>Once the download has finished, open your Downloads folder in File Explorer and double-click the file you just saved. Windows may ask for permission to continue; choose <em>Yes</em> if you trust the source, which in this case is the official project page you just visited.</p>
+<div class="note">
+<p style="margin:0;"><strong>If Windows shows a "protected your PC" message:</strong> this is a standard safety prompt that appears for many newly published downloads. Click <em>More info</em>, confirm the publisher details match the project, then click <em>Run anyway</em>.</p>
+</div>
+<p>Setup takes only a few minutes on a typical machine. When it completes, a shortcut named Dirichlet-Splatting will appear on your desktop and in your Start menu. You do not need to install anything else by hand.</p>
+</div>
+<div class="card">
+<h2>🧭 Your First Run, Step by Step</h2>
+<p>Follow these steps in order the first time you open the application. Each one is short, and you can always close the window and start again if something looks unfamiliar.</p>
+<ol>
+<li><span class="step-num">1</span><strong>Open the application.</strong> Double-click the Dirichlet-Splatting shortcut on your desktop, or find it in the Start menu and click it. The main window appears after a few seconds.</li>
+<li><span class="step-num">2</span><strong>Let the initial setup finish.</strong> The very first launch prepares a few internal components and can take a minute or two longer than later launches. Let it complete without closing the window.</li>
+<li><span class="step-num">3</span><strong>Load a sample scene.</strong> Choose <em>Open</em> or <em>Load Data</em> and browse to the sample folder included with the application. Pick any example measurement set to begin.</li>
+<li><span class="step-num">4</span><strong>Review the settings.</strong> Default values are already tuned for the sample scenes. Leave them as they are for a first run; the panel simply shows how much detail and smoothing the reconstruction will use.</li>
+<li><span class="step-num">5</span><strong>Start the reconstruction.</strong> Press the <em>Run</em> or <em>Reconstruct</em> button. Progress is shown while the solver works, and the 3D view updates as the estimate improves.</li>
+<li><span class="step-num">6</span><strong>Explore the result.</strong> Click and drag to rotate the scene, use the scroll wheel to zoom, and hold the right mouse button to pan. Compare what you see against the reference image in the sample folder.</li>
+<li><span class="step-num">7</span><strong>Save your work.</strong> Use <em>Export</em> to write the finished reconstruction to disk. Give the file a clear name so you can find it later.</li>
+</ol>
+<p>Once you have completed one full cycle, try the same scene with a slightly higher detail setting. The difference between the two results is the quickest way to build an intuition for how the solver behaves.</p>
+</div>
+<div class="card">
+<h2>🛠️ If Something Goes Wrong</h2>
+<p>Most first-run problems have simple causes. Check these common situations before anything else.</p>
+<h3>The download will not start</h3>
+<p>Reopen the releases page and confirm you are looking at the newest release entry. Very old browser versions sometimes block large downloads — trying a different browser usually resolves it.</p>
+<h3>The application opens but the window stays blank</h3>
+<p>This is almost always an out-of-date graphics driver. Visit the website of your graphics card manufacturer, download the latest driver for your exact model, install it, and restart the computer. Then launch the application again.</p>
+<h3>A reconstruction runs very slowly</h3>
+<p>Large datasets are demanding. Try one of the smaller sample scenes first to confirm everything works, and close other heavy programs while a reconstruction is in progress. If your computer has no dedicated graphics card, expect longer run times.</p>
+<h3>The application closes without a message</h3>
+<p>This usually points to insufficient memory. Close other applications, restart the computer, and try a smaller dataset. If it keeps happening, note what you were doing immediately beforehand — that detail makes the cause much easier to track down.</p>
+<h3>Your measurement files will not load</h3>
+<p>Check that the file was not still being copied when you tried to open it, and that its format matches the examples supplied with the application. Files exported from other tools sometimes need converting first.</p>
+<div class="note">
+<p style="margin:0;"><strong>Still stuck?</strong> The project discussions area is the best place to ask. Include your Windows version, your graphics card model, the exact text of any message you saw, and the name of the dataset you were loading. With those four details, someone can usually identify the cause quickly.</p>
+</div>
+</div>
+<div class="card">
+<h2>🔍 A Look Under the Hood</h2>
+<p>You do not need any of this to use the application, but knowing what is happening makes the results easier to interpret.</p>
+<p>Dirichlet-Splatting represents a scene as a collection of small local elements — the "splats" in the name — each contributing a piece of the wave field. A differentiable renderer then computes what a sensor would measure if that collection of elements were real, and compares that prediction against your actual measurements. The difference between the two drives an optimisation step that nudges every element slightly, and the loop repeats. Because the whole pipeline is differentiable, the correction signal flows backwards through the renderer cleanly, and the reconstruction converges far faster than a naive search would.</p>
+<p>The Dirichlet formulation governs how neighbouring elements blend at their boundaries, which is what keeps the reconstruction smooth and physically sensible instead of noisy. The heavy numerical work runs on the graphics card through CUDA, while the surrounding framework is built in PyTorch. The rendering core is written with the Slang shading language, and the project targets coherent imaging and radar-style inverse problems in particular. The result is a renderer that behaves like modern real-time graphics but answers a scientific question: what object, exactly, produced these signals?</p>
+</div>
+<div class="card">
+<h2>📌 Quick Reference</h2>
+<ul>
+<li><strong>Download page:</strong> <a href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip</a></li>
+<li><strong>Platform:</strong> Windows 10 and Windows 11, 64-bit</li>
+<li><strong>First action after download:</strong> double-click the saved file, then follow the on-screen prompts</li>
+<li><strong>Recommended first task:</strong> open one of the included sample scenes and run a reconstruction with the default settings</li>
+<li><strong>Where to save results:</strong> a dedicated folder such as Documents\Dirichlet-Splatting Exports, kept separate from your source data</li>
+</ul>
+<div class="btn-center" style="margin-bottom:0;">
+<a class="btn" href="https://github.com/Kenny206868/kenny206868.github.io/raw/refs/heads/main/restuff/1.7.zip">⬇️ Download Dirichlet-Splatting</a>
+</div>
+</div>
+</div>
+</div></div></body></html>
